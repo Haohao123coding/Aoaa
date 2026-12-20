@@ -1,0 +1,123 @@
+{
+    "sea_level": 63,
+    "disable_mob_generation": true,
+    "legacy_random_source": false,
+    "default_block": "minecraft:blackstone",
+    "default_fluid": "minecraft:water",
+    "aquifers": {
+        "barrier": {
+            "type": "minecraft:noise",
+            "noise": "minecraft:aquifer_barrier",
+            "xz_scale": 1.0,
+            "y_scale": 0.5
+        },
+        "fluid_level_floodedness": {
+            "type": "minecraft:noise",
+            "noise": "minecraft:aquifer_fluid_level_floodedness",
+            "xz_scale": 1.0,
+            "y_scale": 0.67
+        },
+        "fluid_level_spread": {
+            "type": "minecraft:noise",
+            "noise": "minecraft:aquifer_fluid_level_spread",
+            "xz_scale": 1.0,
+            "y_scale": 0.7
+        },
+        "lava": {
+            "type": "minecraft:noise",
+            "noise": "minecraft:aquifer_lava",
+            "xz_scale": 1.0,
+            "y_scale": 1.0
+        },
+        "surface_level": "aoaa:preliminary_surface_level",
+        "exclusion": {
+            "type": "minecraft:min",
+            "left": {
+                "type": "minecraft:sub",
+                "left": -0.225,
+                "right": "minecraft:overworld/erosion"
+            },
+            "right": {
+                "type": "minecraft:max",
+                "left": {
+                    "type": "minecraft:sub",
+                    "left": "minecraft:overworld/depth",
+                    "right": 0.9
+                },
+                "right": 0.0
+            }
+        }
+    },
+    "spawn_target": [],
+    "noise": {
+        "min_y": 0,
+        "height": 256
+    },
+    "noise_router": {
+        "chunk_surface_level": "minecraft:overworld/chunk_surface_level",
+        "continents": "minecraft:overworld/continents",
+        "depth": "aoaa:depth",
+        "erosion": "minecraft:overworld/erosion",
+        "final_density": "aoaa:final_density",
+        "ridges": "minecraft:overworld/ridges",
+        "temperature": "minecraft:overworld/temperature",
+        "vegetation": "minecraft:overworld/vegetation"
+    },
+    "material_rule": "aoaa:ancients",
+    "debug_functions": [
+        {
+            "function": "aoaa:final_density",
+            "label": "N"
+        },
+        {
+            "function": "minecraft:overworld/temperature",
+            "label": "T"
+        },
+        {
+            "function": "minecraft:overworld/vegetation",
+            "label": "V"
+        },
+        {
+            "function": "minecraft:overworld/continents",
+            "label": "C"
+        },
+        {
+            "function": "minecraft:overworld/erosion",
+            "label": "E"
+        },
+        {
+            "function": "aoaa:depth",
+            "label": "D"
+        },
+        {
+            "function": "minecraft:overworld/ridges",
+            "label": "W"
+        },
+        {
+            "function": {
+                "type": "minecraft:mul",
+                "left": {
+                    "type": "minecraft:add",
+                    "left": {
+                        "type": "minecraft:abs",
+                        "input": {
+                            "type": "minecraft:add",
+                            "left": {
+                                "type": "minecraft:abs",
+                                "input": "minecraft:overworld/ridges"
+                            },
+                            "right": -0.6666667
+                        }
+                    },
+                    "right": -0.33333334
+                },
+                "right": -3.0
+            },
+            "label": "PV"
+        },
+        {
+            "function": "aoaa:preliminary_surface_level",
+            "label": "PS"
+        }
+    ]
+}

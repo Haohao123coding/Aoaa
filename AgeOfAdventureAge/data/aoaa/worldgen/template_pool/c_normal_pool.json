@@ -1,0 +1,185 @@
+{
+    "fallback": "aoaa:c_end_pool",
+    "elements": [
+        {
+            "weight": 6,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_c1"
+            }
+        },
+        {
+            "weight": 4,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_c2"
+            }
+        },
+        {
+            "weight": 6,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_e1"
+            }
+        },
+        {
+            "weight": 4,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_e2"
+            }
+        },
+        {
+            "weight": 2,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_field"
+            }
+        },
+        {
+            "weight": 2,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_magma"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_magn"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_railgun"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_redstone"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_repeater"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_t1"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_t2"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_t3"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_t4"
+            }
+        },
+        {
+            "weight": 2,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_target"
+            }
+        },
+        {
+            "weight": 2,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_tool_house"
+            }
+        },
+        {
+            "weight": 2,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_tree"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_tree_in"
+            }
+        },
+        {
+            "weight": 2,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_v1"
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "single_pool_element",
+                "projection": "rigid",
+                "processors": "minecraft:empty",
+                "location": "aoaa:c_warp"
+            }
+        }
+    ]
+}

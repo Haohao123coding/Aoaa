@@ -1,0 +1,22 @@
+{
+    "structures": [
+        {
+            "structure": "aoaa:black_desert_tower_1",
+            "weight": 5
+        },
+        {
+            "structure": "aoaa:black_desert_tower_2",
+            "weight": 3
+        },
+        {
+            "structure": "aoaa:black_desert_tower_3",
+            "weight": 2
+        }
+    ],
+    "placement": {
+        "type": "random_spread",
+        "spacing": 32,
+        "separation": 8,
+        "salt": 42857391
+    }
+}

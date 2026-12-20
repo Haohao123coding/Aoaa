@@ -1,0 +1,28 @@
+{
+    "parent": "aoaa:go",
+    "criteria": {
+        "entered_ancients": {
+            "trigger": "changed_dimension",
+            "conditions": {
+                "from": "minecraft:overworld",
+                "to": "aoaa:ancients"
+            }
+        }
+    },
+    "display": {
+        "icon": {
+            "id": "minecraft:sandstone"
+        },
+        "title": {
+            "translate": "advancements.aoaa.ancients.title"
+        },
+        "description": {
+            "translate": "advancements.aoaa.ancients.description"
+        }
+    },
+    "requirements": [
+        [
+            "entered_ancients"
+        ]
+    ]
+}

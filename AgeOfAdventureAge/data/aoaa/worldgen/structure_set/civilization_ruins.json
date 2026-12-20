@@ -1,0 +1,14 @@
+{
+    "structures": [
+        {
+            "structure": "aoaa:civilization_ruins",
+            "weight": 1
+        }
+    ],
+    "placement": {
+        "type": "random_spread",
+        "spacing": 48,
+        "separation": 16,
+        "salt": 329572956
+    }
+}

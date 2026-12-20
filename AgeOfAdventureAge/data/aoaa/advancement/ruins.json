@@ -1,0 +1,35 @@
+{
+    "parent": "aoaa:ancients",
+    "criteria": {
+        "in_ruins": {
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:location": {
+                            "structures": "aoaa:civilization_ruins"
+                        }
+                    }
+                }
+            },
+            "trigger": "minecraft:location"
+        }
+    },
+    "display": {
+        "icon": {
+            "id": "minecraft:gilded_blackstone"
+        },
+        "title": {
+            "translate": "advancements.aoaa.ruins.title"
+        },
+        "description": {
+            "translate": "advancements.aoaa.ruins.description"
+        }
+    },
+    "requirements": [
+        [
+            "in_ruins"
+        ]
+    ]
+}

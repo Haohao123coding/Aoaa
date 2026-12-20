@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:jigsaw",
+    "biomes": "aoaa:the_desertest",
+    "step": "surface_structures",
+    "terrain_adaptation": "bury",
+    "spawn_overrides": {},
+    "start_pool": "aoaa:o_start_pool",
+    "size": 10,
+    "start_height": {
+        "type": "uniform",
+        "max_inclusive": { "absolute": 32 },
+        "min_inclusive": { "absolute": 8 }
+    },
+    "max_distance_from_center": 100,
+    "use_expansion_hack": false
+}

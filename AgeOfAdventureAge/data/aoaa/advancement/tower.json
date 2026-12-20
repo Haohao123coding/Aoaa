@@ -1,0 +1,69 @@
+{
+    "parent": "aoaa:ancients",
+    "criteria": {
+        "in_tower_1": {
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:location": {
+                            "structures": "aoaa:black_desert_tower_1"
+                        }
+                    }
+                }
+            },
+            "trigger": "minecraft:location"
+        },
+        "in_tower_2": {
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:location": {
+                            "structures": "aoaa:black_desert_tower_2"
+                        }
+                    }
+                }
+            },
+            "trigger": "minecraft:location"
+        },
+        "in_tower_3": {
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:location": {
+                            "structures": "aoaa:black_desert_tower_3"
+                        }
+                    }
+                }
+            },
+            "trigger": "minecraft:location"
+        }
+    },
+    "display": {
+        "icon": {
+            "id": "minecraft:blackstone"
+        },
+        "title": {
+            "translate": "advancements.aoaa.tower.title"
+        },
+        "description": {
+            "translate": "advancements.aoaa.tower.description"
+        }
+    },
+    "requirements": [
+        [
+            "in_tower_1"
+        ],
+        [
+            "in_tower_2"
+        ],
+        [
+            "in_tower_3"
+        ]
+    ]
+}

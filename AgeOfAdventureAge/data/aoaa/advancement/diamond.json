@@ -1,0 +1,26 @@
+{
+    "parent": "aoaa:ancients",
+    "criteria": {
+        "imp": {
+            "trigger": "impossible"
+        }
+    },
+    "display": {
+        "icon": {
+            "id": "minecraft:diamond_helmet"
+        },
+        "frame": "goal",
+        "hidden": true,
+        "title": {
+            "translate": "advancements.aoaa.diamond.title"
+        },
+        "description": {
+            "translate": "advancements.aoaa.diamond.description"
+        }
+    },
+    "requirements": [
+        [
+            "imp"
+        ]
+    ]
+}

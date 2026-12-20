@@ -1,0 +1,26 @@
+{
+    "criteria": {
+        "in_game": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "display": {
+        "announce_to_chat": false,
+        "show_toast": false,
+        "background": "minecraft:block/sandstone",
+        "icon": {
+            "id": "minecraft:gold_nugget"
+        },
+        "title": {
+            "translate": "advancements.aoaa.root.title"
+        },
+        "description": {
+            "translate": "advancements.aoaa.root.description"
+        }
+    },
+    "requirements": [
+        [
+            "in_game"
+        ]
+    ]
+}

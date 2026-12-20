@@ -1,0 +1,11 @@
+{
+    "type": "aoaa:ancients",
+    "generator": {
+        "type": "noise",
+        "biome_source": {
+            "type": "fixed",
+            "biome": "aoaa:the_desertest"
+        },
+        "settings": "aoaa:ancients"
+    }
+}

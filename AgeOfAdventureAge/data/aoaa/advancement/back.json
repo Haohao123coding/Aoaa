@@ -1,0 +1,35 @@
+{
+    "parent": "aoaa:ancients",
+    "criteria": {
+        "in_portal": {
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:location": {
+                            "structures": "aoaa:ancient_portal_the_desertest"
+                        }
+                    }
+                }
+            },
+            "trigger": "minecraft:location"
+        }
+    },
+    "display": {
+        "icon": {
+            "id": "minecraft:poplar_sign"
+        },
+        "title": {
+            "translate": "advancements.aoaa.back.title"
+        },
+        "description": {
+            "translate": "advancements.aoaa.back.description"
+        }
+    },
+    "requirements": [
+        [
+            "in_portal"
+        ]
+    ]
+}

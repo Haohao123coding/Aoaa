@@ -1,0 +1,50 @@
+{
+    "parent": "aoaa:root",
+    "criteria": {
+        "in_portal_desert": {
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:location": {
+                            "structures": "aoaa:ancient_portal_desert"
+                        }
+                    }
+                }
+            },
+            "trigger": "minecraft:location"
+        },
+        "in_portal_plains": {
+            "conditions": {
+                "player": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:location": {
+                            "structures": "aoaa:ancient_portal_plains"
+                        }
+                    }
+                }
+            },
+            "trigger": "minecraft:location"
+        }
+    },
+    "display": {
+        "icon": {
+            "id": "minecraft:compass"
+        },
+        "title": {
+            "translate": "advancements.aoaa.go.title"
+        },
+        "description": {
+            "translate": "advancements.aoaa.go.description"
+        }
+    },
+    "requirements": [
+        [
+            "in_portal_desert",
+            "in_portal_plains"
+        ]
+    ]
+}
